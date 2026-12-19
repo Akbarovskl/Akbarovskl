@@ -1,4 +1,4 @@
-<h1 align="center">💻 Akbarovski 🎄 </h1>
+<h1 align="center">💻 Akbarovski 🌨️ </h1>
 
 ###
 
